@@ -1,1 +1,23 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "posts": [
+    {
+      "id": "2127057967900139532",
+      "date": "2026-11-29",
+      "type": "post",
+      "title": "",
+      "content": "Another free backlink hack for your SaaS: get listed on the Auth0 Marketplace (DR 90). You get a dofollow link to your site.\n\nHere's how:\n1. Sign up at https://auth0.auth0.com/authorize?client_id=owR84SbaEQJ24xjfTAbtNhhba9icxetI&scope=openid%20profile%20email%20offline_access&response_type=code&redirect_uri=https%3A%2F%2Fpartners.marketplace.auth0.com%2Fcallback&nonce=OmMC9UaBv65c1MxCX7NHD6_XMmQaUAkjF-_7cfJ4V7k&state=eyJyZXR1cm5UbyI6Ii8ifQ&code_challenge_method=S256&code_challenge=7BN8AfQmL0ah74Vh6rulzfvuKTUxll7XaG-p3s4ZJeE\n2. Build an Auth0 integration\n3. Submit it for review\n\nhttps://t.co/G6pqJEM0YG",
+      "author": "Rapid Indexer - Fastest Indexing Tool",
+      "handle": "@rapid_indexer",
+      "link": "https://x.com/rapid_indexer/status/2127057967900139532",
+      "image": "https://pbs.twimg.com/media/HYTT4cGawAAt9oY.jpg",
+      "notes": "在 Auth0 Marketplace 注册、构建 Auth0 integration、提交 review，得到 DR90 的 dofollow link。",
+      "verified": false,
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 22,
+      "quote": null,
+      "comments": []
+    }
+  ]
+}
