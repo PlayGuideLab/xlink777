@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "id": "2127836063565521088",
+      "date": "2026-12-01",
+      "type": "post",
+      "title": "",
+      "content": "Another great visibility hack for your SaaS is to get listed on Asana's app directory (DR 91). You get a dedicated page and a dofollow link.\n\nHere is how:\n\n1. Build an Asana OAuth integration, for example turning tasks in a project into actions in your SaaS (ask Claude to build it for you).\n2. Create the app in Asana's developer console and fill in the listing: icon, descriptions, screenshots, a short screencast and a test account.\n3. Click \"Submit for review\", and once it's approved, click \"Publish app\".",
+      "author": "Taras",
+      "handle": "@tarasshyn",
+      "link": "https://x.com/tarasshyn/status/2127836063565521088",
+      "image": "https://pbs.twimg.com/media/HYeXl_zXEAAN2mB.jpg",
+      "notes": "在 Asana's app directory 构建 Asana OAuth integration、在 developer console 创建 app 并填写 listing（icon、descriptions、screenshots、screencast 和 test account）、提交 review 后 publish，得到 dedicated page 和 dofollow link（DR 91）。",
+      "verified": false,
+      "replies": 1,
+      "reposts": 0,
+      "likes": 13,
+      "views": 982,
+      "quote": null,
+      "comments": []
+    },
+    {
       "id": "2127813476395413926",
       "date": "2026-12-01",
       "type": "post",
