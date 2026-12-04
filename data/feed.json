@@ -1,1 +1,61 @@
-PLACEHOLDER - I will construct properly
+{
+  "posts": [
+    {
+      "id": "2128889944328351774",
+      "date": "2026-12-04",
+      "type": "post",
+      "title": "",
+      "content": "$548k collected in November. His play: get listed inside AI apps.\n\nWho it's for: builders whose tool could plug into ChatGPT, Perplexity or Claude.\n\nNevo David says AI app tool directories are a top source of customers for Postiz, his social media scheduler.\n\nPostiz's Stripe collections on its Indie Hackers page: $15.5k in Nov 2025, $547,746 in Nov 2026.\n\nYou could do this today:\n\n1. List every AI app with a directory of tools users can connect.\n2. Submit your tool to each directory that is open now.\n3. Watch for apps about to open one, and submit the day it opens.\n4. If a form goes quiet, message people who work there.\n\nThe catch: this is his own account of what drove growth. The data doesn't split revenue by channel.\n\nNext step: open the AI app your buyers use most and check who is listed in your category.\n\nSource: Indie Hackers, Dec 3, 2026",
+      "author": "Arman",
+      "handle": "@MetzYurman",
+      "link": "https://x.com/MetzYurman/status/2128889944328351774",
+      "image": null,
+      "notes": "在 AI app（如 ChatGPT、Perplexity、Claude）的 tool directories 提交 tool，得到 customers（Postiz 从 Nov 2025 $15.5k 到 Nov 2026 $547,746）。",
+      "verified": false,
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 6,
+      "quote": null,
+      "comments": []
+    },
+    {
+      "id": "2128610238463123512",
+      "date": "2026-12-04",
+      "type": "post",
+      "title": "",
+      "content": "Here's how to get backlinks for free. (Bookmark this)\n\nFirst, go to Ahrefs' free Backlink Checker. Type in your competitor's website and hit Check backlinks.\n\nThen you're able to see all your competitors' backlinks. At the top you'll see their Domain Rating, how many backlinks they have, and how many websites link to them.\n\nOn the left-hand side of every row, you can see a number. That's the Domain Rating of the website linking to them, showing how much authority that website has.\n\nThe list isn't sorted by that number, so scroll through and find the highest rated ones. Look for directories and \"best of\" lists, like Expertise or the BBB, because those are sites your business can get listed on too.\n\nThen click on the page. If the link to your competitor says \"Visit Website\", copy that, hit Control F and paste \"Visit Website\" in. Then press Enter until you highlight their business.\n\nThen right-click on it and hit Inspect. Look at the code where it says rel equals.\n\nIf that says nofollow, then it's not a legit backlink. Same if it says sponsored or ugc. Google says sponsored is for paid links and ugc is for things like comments and forum posts.\n\nIf it only says noopener, it doesn't say nofollow, so it is a legit backlink. On the Phoenix AC repair list on Expertise, every \"Visit Website\" link just says noopener.\n\nThen look for a \"Get Listed\" or \"Submit your business\" button on that site and put your business on there too.\n\nAnd you're just going to keep going down this list and find more legit backlinks to get your business listed on them as well.",
+      "author": "Dylan Oliva",
+      "handle": "@DylanOlivaGrows",
+      "link": "https://x.com/DylanOlivaGrows/status/2128610238463123512",
+      "image": "https://pbs.twimg.com/media/HYpWLUvXYAA0znX.jpg",
+      "notes": "用 Ahrefs 免费 Backlink Checker 查竞争对手的 directory 和 best-of 列表（如 Expertise、BBB），检查 rel 不是 nofollow/sponsored/ugc，然后 Get Listed，得到免费 backlink。",
+      "verified": false,
+      "replies": 1,
+      "reposts": 0,
+      "likes": 3,
+      "views": 375,
+      "quote": null,
+      "comments": []
+    },
+    {
+      "id": "2128828526354981304",
+      "date": "2026-12-04",
+      "type": "post",
+      "title": "",
+      "content": "🇺🇸 5 us regional backlinks that obliterate a guest post at DR 80:\n\nhttps://www.bbb.org/ → get accredited → link to your site on your profile\n\nhttps://www.chamberofcommerce.com/ → add your business to your city's directory\n\nhttps://patch.com → publish news and events in your town on the town's page\n\nhttps://t.co/zcmuSgYxmk → get called by US journalists that need expert quotes\n\nhttps://t.co/rDF5EAZn17 → answer expert questions → get featured on real us websites\n\n(bonus: https://t.co/m5OPS74upl → no time to do all of this? we do it for you)\n\nsave for later.",
+      "author": "Aabhas Vijay | SEO + AI Search",
+      "handle": "@VijayAabhas",
+      "link": "https://x.com/VijayAabhas/status/2128828526354981304",
+      "image": "https://pbs.twimg.com/media/HYsePN-bsAE7pgl.jpg",
+      "notes": "在 bbb.org 获取 accredited 后 profile 放链接；在 chamberofcommerce.com 添加 business 到城市目录；在 patch.com 发布 town news，得到 US regional backlinks（优于 DR80 guest post）。",
+      "verified": false,
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 12,
+      "quote": null,
+      "comments": []
+    }
+  ]
+}
