@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "id": "2129208402689622055",
+      "date": "2026-12-05",
+      "type": "post",
+      "title": "",
+      "content": "Claude can now get your business featured on sites like Forbes and HuffPost.\n\nReporters ask for experts to quote every day.\n\nOn Qwoted/HARO (and many others), you can read exactly what they're looking for.\n\nOne Forbes reporter needed experts to comment on Claude for example.\n\nIf a reporter uses your answer, you can end up in the article with a link.\n\nThat's how ManyChat's blog ended up quoting me.\n\nIf you've heard of HARO (Help a Reporter Out), it's the same idea.\n\nBuzzStream found that 70% of the requests it studied on Qwoted came from sites with a Domain Authority of 70 or higher.\n\nFirst, give Claude access to your website with the SEO Plugin.\n\nIn Claude, go to Settings → Plugins → Browse plugins, search for “SEO” and add the https://t.co/uEB1KwUYhf Plugin.\n\nYou'll use it in step 3.\n\nThen add the Qwoted skill. It does three things:\n\nEvery morning, Claude reads the new requests and keeps the ones you can answer from experience.\n\nIt writes a short reply in your voice, backs it up with one real number and sends it before the reporter's deadline.\n\nClaude uses the Plugin to publish a statistics page on your site, with a source for every number.\n\nIt includes that page in your reply so the reporter has something to cite.\n\nThe next writer who searches for those numbers can find your page too.",
+      "author": "borja",
+      "handle": "@borjafat",
+      "link": "https://x.com/borjafat/status/2129208402689622055",
+      "image": null,
+      "notes": "在 Qwoted/HARO 用 Claude 添加 SEO Plugin 和 Qwoted skill，每天读请求、写带真实数字的回复并发布统计页，得到 Forbes/HuffPost 等 DA70+ 文章链接。",
+      "verified": false,
+      "replies": 2,
+      "reposts": 1,
+      "likes": 2,
+      "views": 324,
+      "quote": null,
+      "comments": []
+    },
+    {
       "id": "2128889944328351774",
       "date": "2026-12-04",
       "type": "post",
