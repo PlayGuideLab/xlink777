@@ -1,1 +1,23 @@
-PLACEHOLDER_FOR_FULL_JSON_CONTENT
+{
+  "posts": [
+    {
+      "id": "2130619017144713216",
+      "date": "2026-12-09",
+      "type": "post",
+      "title": "",
+      "content": "I submitted my AI product to 132 free directories. 15 went live. The free pool just ran dry.\n\nWho should read this: solo founders and indie hackers doing SEO on a $0 budget — submitting your own product to free directories, one by one.\nWho should skip it: if you pay for listings, this isn't your game. Paid directories play by different rules.\n\nTHE LEDGER — Oct 30 to Dec 9, 40 days\n- Directories in my library: 3,202\n- Submitted: 132\n- Live listings: 15\n- Daily target I set: 10 a day\n- Dec 6: 1. Dec 7: 1. Dec 8: 1. Dec 9: 1.\n- The clean free pool is empty. I'm not forcing bad submissions to protect a number.\n\nTHREE THINGS THAT WORKED\n1. A ruthless filter, applied before typing a word. Free + dofollow + a real submission form + no badge required. Of 3,202 domains, only 321 passed. Everything else was skipped on purpose, not missed. Proof it works: on one directory my agency now ranks #2 in its category, and my support tool #10 of 17 in its.\n2. Check the live page yourself. One directory's own search said \"0 results\" for my product — the listing page was live anyway. Site search lies; direct links don't.\n3. Submit only your own real product. One directory rejected my AI support tool outright — its homepage is in Chinese and they only list English pages. Fix the page, then resubmit. Don't fake it.\n\nTHREE TRAPS THAT ATE MY TIME\n1. \"Free\" listings that demand a badge on your site, checked monthly — or a backlink first. The badge costs more SEO than the listing gives. Skip.\n2. Pricing pages that say \"every listing is paid\" — $49 or $79, no free tier at all. Read the pricing page before you fill in the form.\n3. Dead sites. In one batch of 17, 11 wouldn't even load — timeouts, DNS failures, a paused deployment, a bot wall. Log them, move on, retry in a week. Don't hammer a dead door.\n\nWHAT'S STILL OPEN\n- One directory approved my product and goes live Jan 31. Free link, nofollow — or $6.99 to go live now. I chose to wait.\n- One more reopens Dec 11 at 7am my time, one slot a day. That's the next slot on my list.\n\nMY CALL\nFree directories are a slow, honest channel. 15 live from 132 tries is about an 11% hit rate — and the real lesson is knowing when the pool is empty and stopping, instead of paying to keep a dead number alive.\n\nSteal this checklist before your next submission:\n- Free tier real? Dofollow? Form exists? No badge, no forced backlink?\n- After submitting, open the live listing page directly — never trust the site's own search.\n- If it wants a badge, a backlink, or money — skip it, write down why, move on.\n- Only submit products you actually own.\n\nWhat's your hit rate on free directories — and did any of them ever send you a real customer?",
+      "author": "大帅 ｜ 一个人做AI客服",
+      "handle": "@dasearth666",
+      "link": "https://x.com/dasearth666/status/2130619017144713216",
+      "image": null,
+      "notes": "在 3202 个目录库中过滤出 free+dofollow+有表单+无 badge 的 321 个，提交 132 个，40 天得到 15 个 live listings（hit rate 约 11%），并检查 live page、只提交自己产品，避开 badge/paid/dead sites。",
+      "verified": false,
+      "replies": 5,
+      "reposts": 0,
+      "likes": 2,
+      "views": 29,
+      "quote": null,
+      "comments": []
+    }
+  ]
+}
