@@ -1,1 +1,42 @@
-PLACEHOLDER_FOR_FULL_JSON_FROM_TMP
+{
+  "posts": [
+    {
+      "id": "2133239113776087327",
+      "date": "2026-12-16",
+      "type": "post",
+      "title": "",
+      "content": "If your SaaS has any overlap with WordPress users (embeds, widgets, forms, or SEO helpers), shipping a lightweight companion plugin opens a large official channel.\n\nLaunchFilter audit snapshot for https://wordpress.org/plugins/developers/ :\n- Domain Rating: DR 97\n- Estimated monthly visits: 6.1M (Nov 2026)\n- Submission cost: Free\n- Badge or reciprocal link rule: None\n- Link rel: Unverified (treat this as high-intent storefront distribution and brand authority)\n\nThree rules from the official WordPress plugin guidelines to verify before you submit:\n1. License compatibility: your plugin code must be GPLv2 or later compatible, with readable source code.\n2. No artificial feature locks: WordPress rejects plugins that gate built-in plugin code behind license keys, paywalls, or time-limited trials. Connecting to an external SaaS service is allowed only when the external service provides real functionality and is clearly documented.\n3. You must host the release in the official Subversion repo WordPress assigns you, because the directory is a hosting platform rather than a plain link list.\n\nOne well-scoped helper plugin can send recurring product signups long after launch week ends.",
+      "author": "Ryan Blake",
+      "handle": "X_RyanBlake",
+      "link": "https://x.com/X_RyanBlake/status/2133239113776087327",
+      "image": "https://pbs.twimg.com/media/HZrJlNvXoAADR88.jpg",
+      "notes": "在 WordPress.org Plugin Directory (DR97) 提交轻量 companion plugin（遵守 GPLv2+、无人工功能锁、使用官方 SVN 托管），得到免费无 badge 的高权重官方分发和外链。",
+      "verified": false,
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 7,
+      "quote": null,
+      "comments": []
+    },
+    {
+      "id": "2132396424813830322",
+      "date": "2026-12-14",
+      "type": "post",
+      "title": "",
+      "content": "I submitted https://debutyard.com to 200+ directories. These 6 gave me a free dofollow backlink within 1 day.\n\n1. https://uno.directory\n2. https://findly.tools\n3. https://www.tinyshelf.co/\n4. https://twelve.tools\n5. https://www.provenexpert.com/en-us/\n6. https://publishyoursaas.com",
+      "author": "Henry Muli",
+      "handle": "henmuli",
+      "link": "https://x.com/henmuli/status/2132396424813830322",
+      "image": "https://pbs.twimg.com/media/HZRra-vXsAEosou.jpg",
+      "notes": "在 uno.directory、findly.tools、tinyshelf.co、twelve.tools、provenexpert.com、publishyoursaas.com 提交，得到 1 天内免费 dofollow 外链。",
+      "verified": false,
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 19,
+      "quote": null,
+      "comments": []
+    }
+  ]
+}
