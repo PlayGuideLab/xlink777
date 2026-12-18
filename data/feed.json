@@ -1,1 +1,61 @@
-PLACEHOLDER_FEED
+{
+  "posts": [
+    {
+      "id": "2133603476974305363",
+      "date": "2026-12-17",
+      "type": "post",
+      "title": "",
+      "content": "Yesterday's real backlink log: submitted PR #954 to filipecalegario/awesome-generative-ai (DR 96) with zero badge requirement and $0 listing fee.\n\nTwo things we filtered out before wasting time: one repo had external PRs closed, and one popular launch site turned out to be a waitlist SaaS with no free directory slot. Checking repo rules first saves hours.",
+      "author": "Ryan Blake",
+      "handle": "X_RyanBlake",
+      "link": "https://x.com/X_RyanBlake/status/2133603476974305363",
+      "image": null,
+      "notes": "在 filipecalegario/awesome-generative-ai (DR 96) 提交 PR #954（零 badge 要求、$0），得到 dofollow 外链；先检查 repo 规则避免浪费时间。",
+      "verified": false,
+      "replies": 0,
+      "reposts": 0,
+      "likes": 1,
+      "views": 62,
+      "quote": null,
+      "comments": []
+    },
+    {
+      "id": "2132500304889352482",
+      "date": "2026-12-14",
+      "type": "post",
+      "title": "",
+      "content": "Founders pay 100s of dollars to get dofollow links, but I am giving away these 20 for free. Directories like these took our product's DR from 1 to 16 in 4 days\n\n1. Twelve Tools @samuelpigny (DR 85)\n2. @FazierHQ (DR 85)\n3. startupfa(.)me (DR 84)\n4. @findlytools (DR 82)\n5. @turbo0_hahaha (DR 82)\n6. @stackshareio (DR 78)\n7. @nicklaunches (DR 77)\n8. @submitaitools (DR 76)\n9. ToolFame @realhyhor (DR 76)\n10. tinyshelf(.)co (DR 75)\n11. neeed @joulsounet (DR 75)\n12. CodeHype @harisahmad59 (DR 75)\n13. dofollow(.)tools (DR 75)\n14. @scrolllaunch (DR 75)\n15. @launch_llama (DR 74)\n16. deeplaunch(.)io (DR 74)\n17. @launchpadly (DR 73)\n18. @launchitfast (DR 73)\n19. showmysites(.)com (DR 72)\n20. @ToolDirs (DR 72)",
+      "author": "Rahul",
+      "handle": "rahul_twtss",
+      "link": "https://x.com/rahul_twtss/status/2132500304889352482",
+      "image": "https://pbs.twimg.com/media/HZgpFATbgAApvDv.jpg",
+      "notes": "在 Twelve Tools (DR85)、Fazier (DR85)、startupfa.me (DR84) 等 20 个目录提交，产品 DR 从 1 升到 16（4 天）。",
+      "verified": false,
+      "replies": 5,
+      "reposts": 6,
+      "likes": 13,
+      "views": 504,
+      "quote": null,
+      "comments": []
+    },
+    {
+      "id": "2132864099487010917",
+      "date": "2026-12-15",
+      "type": "post",
+      "title": "",
+      "content": "Not all launch directories are created equal. One thing to look out for is the directory where the free queue is months long, it means you are going to see no backlink for months.\n\nhttps://Todays.tools gives you a dofollow backlink within 24 hours for free.",
+      "author": "Tom Baker",
+      "handle": "tombaker",
+      "link": "https://x.com/tombaker/status/2132864099487010917",
+      "image": null,
+      "notes": "在 Todays.tools 提交，得到 24 小时内免费 dofollow 外链。",
+      "verified": false,
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 30,
+      "quote": null,
+      "comments": []
+    }
+  ]
+}
