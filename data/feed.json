@@ -1,1 +1,49 @@
-PLACEHOLDER_FULL_JSON_HERE
+{
+  "posts": [
+    {
+      "id": "2115790132230111394",
+      "date": "2026-10-29",
+      "type": "post",
+      "title": "",
+      "content": "分享一个无限外链的方法，打开Google直接搜索：\n\n• 挖博客外链：inurl:blog + \"leave a reply\" + ai image generator 。 搜索到的外链必定是可以发的\n\n• 挖资源推荐页：搜 ai tools +  inurl:resources 或 ai tools + inurl:links \"submit\"。这种页面天生就是为了收录工具而建的\n\n• 挖客座投稿页：搜 ai + \"write for us\" 或 ai + \"guest post guidelines\"。直接找到接受外部投稿的博客",
+      "author": "秀才",
+      "handle": "@jinlv11",
+      "link": "https://x.com/jinlv11/status/2115790132230111394",
+      "image": "https://pbs.twimg.com/media/HVzL5hua4AA4dc3.jpg",
+      "notes": "在 Google 用 inurl:blog + \"leave a reply\" + 关键词找可评论博客，inurl:resources 或 inurl:links 找资源页，\"write for us\" 找客座页，提交得到外链",
+      "verified": false,
+      "replies": 42,
+      "reposts": 77,
+      "likes": 569,
+      "views": 58887,
+      "quote": null,
+      "comments": [
+        {
+          "author": "秀才",
+          "handle": "@jinlv11",
+          "content": "关键词可以换成自己主题相关的",
+          "link": "https://x.com/jinlv11/status/2115791115106632124"
+        }
+      ]
+    },
+    {
+      "id": "2136108008341921937",
+      "date": "2026-12-24",
+      "type": "post",
+      "title": "",
+      "content": "If you need help with backlinks, this is the first thing I set up for every one of my own sites and client sites.\n\nThis takes 60 seconds with Google Alerts, and you never have to think about it again:\n\n1. Go to https://www.google.com/alerts\n2. Create an alert for your domain: \"https://t.co/JLZP0RZGbb\" -site:https://t.co/JLZP0RZGbb\n3. Create a second alert for your brand name: \"Your Business Name\" -site:https://t.co/JLZP0RZGbb\n4. Click \"Show options\" on both and set \"How many\" to \"All results\" and \"How often\" to \"At most once a day\"\n5. Click \"Create Alert\"\n\n(You can also add -\"text\" to filter out noise like footer credits.)\n\nGoogle will email you whenever a new directory, social profile, article, website or forum mentions your site. \n\nIt is also an easy way to spot unlinked mentions you can turn into backlinks. Just find everyone on this list and call or email them.\n\nIf you want more quick tips like this, let me know below and I'll do more.",
+      "author": "Alex Kim",
+      "handle": "@WorkbenchSEO",
+      "link": "https://x.com/WorkbenchSEO/status/2136108008341921937",
+      "image": "https://pbs.twimg.com/media/HaT6Z1yXkAAsvjV.png",
+      "notes": "在 Google Alerts 设置域名和品牌名警报（排除自己站点），收到提及邮件后联系对方把无链接提及变成外链",
+      "verified": false,
+      "replies": 2,
+      "reposts": 0,
+      "likes": 3,
+      "views": 46,
+      "quote": null,
+      "comments": []
+    }
+  ]
+}
