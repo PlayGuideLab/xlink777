@@ -1,1 +1,106 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "posts": [
+    {
+      "id": "2136537863701635318",
+      "date": "2026-12-25",
+      "type": "post",
+      "title": "",
+      "content": "Claude watches journalist requests on Connectively and drafts my answers\n\nI skim each one before it goes. last month: 214 answers, 39 got published. roughly 1 in 5, each one a backlink\n\nconnectively puts it at $4.6k in link value",
+      "author": "Dima Maslennikov",
+      "handle": "@dimaslennikov",
+      "link": "https://x.com/dimaslennikov/status/2136537863701635318",
+      "image": "https://pbs.twimg.com/media/HaaByP7WgAA1jzj.jpg",
+      "notes": "在 Connectively 上用 Claude 监控记者请求并起草回答，人工审核后发送，得到发表的媒体外链（作者上月 214 回答 39 发表，约 1/5，价值 $4.6k）",
+      "verified": false,
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 10,
+      "quote": null,
+      "comments": []
+    },
+    {
+      "id": "2136281021205328118",
+      "date": "2026-12-25",
+      "type": "post",
+      "title": "",
+      "content": "高权重外链不一定要花钱买，记者可能正在寻找你这样的行业专家！\n\n分享一个海外SEO外链建设的方法：HARO（Help a Reporter Out）。\n\n具体操作：\n\n→ 注册 https://www.helpareporter.com/\n→ 接收记者发布的专家采访及内容征集需求\n→ 筛选与你所在行业相关的问题\n→ 提供专业观点、原创数据或实战经验\n→ 如果被记者采纳，你的观点可能被媒体引用，并获得指向官网的外链。\n\nForbes、Entrepreneur、Fast Company 等知名媒体的记者都曾使用过这类渠道寻找采访对象。\n\n这种方式的价值：\n\n→ 获取高质量媒体外链\n→ 提升品牌知名度与行业可信度\n→ 积累第三方权威背书\n→ 为SEO、GEO和AEO积累可信信息来源\n\n核心技巧：及时回复、提供原创观点、展示真实专业经历，避免广告式自我推销。\n\n与其到处寻找外链，不如成为值得媒体引用的信息来源。\n\n值得注意的是，媒体采纳不代表一定会提供外链。",
+      "author": "Shenyuan Wang",
+      "handle": "@ShenyuanNext",
+      "link": "https://x.com/ShenyuanNext/status/2136281021205328118",
+      "image": "",
+      "notes": "在 HARO（helpareporter.com）注册接收记者采访及内容征集需求，筛选行业相关问题提供专业观点、原创数据或实战经验，被采纳后得到媒体外链",
+      "verified": false,
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 144,
+      "quote": null,
+      "comments": []
+    },
+    {
+      "id": "2135586627426587075",
+      "date": "2026-12-23",
+      "type": "post",
+      "title": "",
+      "content": "A useful resource page might link to something outdated.\n\nHere's a way to earn a relevant backlink.\n\n1. Search \"[your topic]\" \"resources\".\n2. Check those resource pages for broken links.\n3. Find a relevant dead page you could replace.\n4. Create a helpful resource covering the missing information.\n5. Contact the editor with the broken URL and replacement.\n\nGive them a real reason to update their page.",
+      "author": "Mimi",
+      "handle": "@slaymargins",
+      "link": "https://x.com/slaymargins/status/2135586627426587075",
+      "image": "",
+      "notes": "在 Google 搜 “[主题]” “resources” 找资源页，检查坏链，创建替代资源联系编辑，得到相关外链",
+      "verified": false,
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 10,
+      "quote": null,
+      "comments": []
+    },
+    {
+      "id": "2115790132230111394",
+      "date": "2026-10-29",
+      "type": "post",
+      "title": "",
+      "content": "分享一个无限外链的方法，打开Google直接搜索：\n\n• 挖博客外链：inurl:blog + \"leave a reply\" + ai image generator 。 搜索到的外链必定是可以发的\n\n• 挖资源推荐页：搜 ai tools +  inurl:resources 或 ai tools + inurl:links \"submit\"。这种页面天生就是为了收录工具而建的\n\n• 挖客座投稿页：搜 ai + \"write for us\" 或 ai + \"guest post guidelines\"。直接找到接受外部投稿的博客",
+      "author": "秀才",
+      "handle": "@jinlv11",
+      "link": "https://x.com/jinlv11/status/2115790132230111394",
+      "image": "https://pbs.twimg.com/media/HVzL5hua4AA4dc3.jpg",
+      "notes": "在 Google 用 inurl:blog + \"leave a reply\" + 关键词找可评论博客，inurl:resources 或 inurl:links 找资源页，\"write for us\" 找客座页，提交得到外链",
+      "verified": false,
+      "replies": 42,
+      "reposts": 77,
+      "likes": 569,
+      "views": 58887,
+      "quote": null,
+      "comments": [
+        {
+          "author": "秀才",
+          "handle": "@jinlv11",
+          "content": "关键词可以换成自己主题相关的",
+          "link": "https://x.com/jinlv11/status/2115791115106632124"
+        }
+      ]
+    },
+    {
+      "id": "2136108008341921937",
+      "date": "2026-12-24",
+      "type": "post",
+      "title": "",
+      "content": "If you need help with backlinks, this is the first thing I set up for every one of my own sites and client sites.\n\nThis takes 60 seconds with Google Alerts, and you never have to think about it again:\n\n1. Go to https://www.google.com/alerts\n2. Create an alert for your domain: \"https://t.co/JLZP0RZGbb\" -site:https://t.co/JLZP0RZGbb\n3. Create a second alert for your brand name: \"Your Business Name\" -site:https://t.co/JLZP0RZGbb\n4. Click \"Show options\" on both and set \"How many\" to \"All results\" and \"How often\" to \"At most once a day\"\n5. Click \"Create Alert\"\n\n(You can also add -\"text\" to filter out noise like footer credits.)\n\nGoogle will email you whenever a new directory, social profile, article, website or forum mentions your site. \n\nIt is also an easy way to spot unlinked mentions you can turn into backlinks. Just find everyone on this list and call or email them.\n\nIf you want more quick tips like this, let me know below and I'll do more.",
+      "author": "Alex Kim",
+      "handle": "@WorkbenchSEO",
+      "link": "https://x.com/WorkbenchSEO/status/2136108008341921937",
+      "image": "https://pbs.twimg.com/media/HaT6Z1yXkAAsvjV.png",
+      "notes": "在 Google Alerts 设置域名和品牌名警报（排除自己站点），收到提及邮件后联系对方把无链接提及变成外链",
+      "verified": false,
+      "replies": 2,
+      "reposts": 0,
+      "likes": 3,
+      "views": 46,
+      "quote": null,
+      "comments": []
+    }
+  ]
+}
