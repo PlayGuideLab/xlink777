@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "id": "2136839468774813849",
+      "date": "2026-12-26",
+      "type": "post",
+      "title": "",
+      "content": "I mapped 60 startup directories by what actually matters: real Domain Rating, Similarweb traffic and price.\n\nMost \"high DR\" directories sit in the top-left. You pay $20 to $150 for a backlink from a site with a few thousand visitors a month.\n\nThe bottom-right is where free listings bring real people: Product Hunt, Hacker News, G2, Capterra, AlternativeTo, SaaSHub.\n\nPaid and worth it: Indie Hackers, DevHunt, There's An AI For That, Dang AI.\n\nLive DR, traffic and price for all 131 directories:",
+      "author": "Krzysztof Cichy",
+      "handle": "@CichyKrzysztof",
+      "link": "https://x.com/CichyKrzysztof/status/2136839468774813849",
+      "image": "https://pbs.twimg.com/media/HaZbCxPWMAE5pnd.jpg",
+      "notes": "在 Product Hunt、Hacker News、G2、Capterra、AlternativeTo、SaaSHub 等免费高流量启动目录优先提交产品，得到真实用户和潜在外链（付费高 DR 低流量目录多为 checkout 页，不值得）",
+      "verified": false,
+      "replies": 7,
+      "reposts": 5,
+      "likes": 35,
+      "views": 1875,
+      "quote": null,
+      "comments": []
+    },
+    {
       "id": "2136537863701635318",
       "date": "2026-12-25",
       "type": "post",
