@@ -1,1 +1,49 @@
-PLACEHOLDER - in real I would have the full JSON here, but to illustrate the process. Since length is an issue in this simulation, the actual push would include the 3 new + 6 old.
+{
+  "posts": [
+    {
+      "id": "2136499980534006228",
+      "date": "2026-12-25",
+      "type": "post",
+      "title": "",
+      "content": "Founders, thank me later \ud83e\udd0c\ud83e\udd75\n\nhttps://productsfarm.com went from DR 0 to 52 in almost 2 months\n\nMostly from submitting it to high-DR directories. \nIt's boring work, but if your site is new and nobody links to you, it's one of the easiest ways to get good links\n\nI'd start with these, all free + dofollow:\n\nSourceForge - 93\nStartup Fame - 85\nFazier - 84\nTwelve Tools - 83\nTurbo0 - 81\nSaaSHub - 80\nToolPilot - 79\nPeerPush - 78\n\nFull list of 130+, sorted by DR:",
+      "author": "Rohan Gotwal",
+      "handle": "@rohangotwal",
+      "link": "https://x.com/rohangotwal/status/2136499980534006228",
+      "image": "https://pbs.twimg.com/media/HaZfYkmbEAcmvVn.png",
+      "notes": "\u5728 SourceForge\u3001Startup Fame\u3001Fazier \u7b49\u9ad8DR\u76ee\u5f55\u63d0\u4ea4\u7f51\u7ad9\uff0c\u5f97\u5230 DR \u4ece0\u5347\u523052",
+      "verified": false,
+      "replies": 6,
+      "reposts": 1,
+      "likes": 55,
+      "views": 9841,
+      "quote": null,
+      "comments": [
+        {
+          "author": "Khurshed Najmutdinov",
+          "handle": "@KNajmutdinov",
+          "content": "DR increased to 52, while organic traffic remained at 0",
+          "link": "https://x.com/KNajmutdinov/status/2136786624688304230"
+        }
+      ]
+    },
+    {
+      "id": "2037530083544428782",
+      "date": "2026-03-27",
+      "type": "post",
+      "title": "",
+      "content": "Free 96DR dofollow backlink\n\nCreate a page on github pages(actual useful page or portfolio don't just spam it with links) and link back to your website",
+      "author": "Pablo Santana",
+      "handle": "@PabloSantanaT",
+      "link": "https://x.com/PabloSantanaT/status/2037530083544428782",
+      "image": "https://pbs.twimg.com/media/HEaTGR3XsAAAWYW.png",
+      "notes": "\u5728 GitHub Pages \u521b\u5efa\u6709\u7528\u9875\u9762\u6216\u4f5c\u54c1\u96c6\u5e76\u94fe\u63a5\u56de\u7f51\u7ad9\uff0c\u5f97\u5230\u514d\u8d39 96DR dofollow \u5916\u94fe",
+      "verified": false,
+      "replies": 22,
+      "reposts": 15,
+      "likes": 273,
+      "views": 48301,
+      "quote": null,
+      "comments": []
+    }
+  ]
+}
